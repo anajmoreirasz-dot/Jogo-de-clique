@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Jogo de Clique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TELA INICIAL -->
+  <div id="inicio">
+    <h1>🎮 Jogo de Clique</h1>
+    <p>Quebre o recorde clicando o máximo possível!</p>
+    <p>🏆 Recorde: <span id="recordeInicio">0</span></p>
+    <button onclick="iniciarJogo()">Iniciar Jogo</button>
+  </div>
+
+  <!-- TELA DO JOGO -->
+  <div id="jogo" class="hidden">
+    <h2>Tempo: <span id="tempo">10</span>s</h2>
+    <h2>Pontos: <span id="pontos">0</span></h2>
+    <button id="botao">CLIQUE!</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
